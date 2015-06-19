@@ -90,4 +90,4 @@ A word of thanks to the [Volatility development team](https://github.com/volatil
 
 How to cantact VolDiff's developer
 ------------------------------------
-Please submit feedback, report bugs, or send feature requests to [@aim4r](https://twitter.com/aim4r), houcem.hachicha[@]gmail.com or [Github](https://github.com/aim4r/VolDiff/issues).
+Please submit feedback, report bugs, or send feature requests to [@aim4r](https://twitter.com/aim4r) (houcem.hachicha[@]gmail.com) or on [Github](https://github.com/aim4r/VolDiff/issues).
