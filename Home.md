@@ -41,7 +41,7 @@ The default Volatility path used in VolDiff is `vol.py`. This path can be easily
 
 How to use VolDiff
 -------------------
-If a single memory image of an potentially infected system is available, use the following command to analyse it using VolDiff:
+If a single memory image of a potentially infected system is available, use the following command to analyse it using VolDiff:
 
 `python VolDiff.py path/to/image.vmem profile --malware-checks`
 
@@ -61,6 +61,9 @@ If a malware sample is available (such as a malicious executable, a PDF or MS Of
 
 VolDiff will create a report to highlight notable changes (new processes, network connections, injected code, drivers etc), as well as any identified indicators of compromise.
 
+Does VolDiff upload files to VirusTotal
+----------------------------------------
+No. VolDiff only queries VirusTotal for the MD5 hash of suspicious processes using a public API key.
 
 What operating systems does VolDiff support
 --------------------------------------------
