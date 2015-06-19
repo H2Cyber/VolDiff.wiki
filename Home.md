@@ -41,12 +41,17 @@ The default Volatility path used in VolDiff is `vol.py`. This path can be easily
 
 How to use VolDiff
 -------------------
+
+#### Analysis of a single memory image
 If a single memory image of a potentially infected system is available, use the following command to analyse it using VolDiff:
 
 `python VolDiff.py path/to/image.vmem profile --malware-checks`
 
 The `--malware-checks` option instructs VolDiff to perform a number of checks such as process parent/child relationships, unusual loaded DLLs, suspicious imports, malicious drivers and much more. VolDiff will save the output of a selection of Volatility plugins for the memory images, then it will create a report to highlight any identified indicators of compromise. 
 
+See [this wiki page](https://github.com/aim4r/VolDiff/wiki/Memory-Analysis-of-DarkComet-using-VolDiff) for a sample VolDiff analysis of a system infected with the [DarkComet](https://en.wikipedia.org/wiki/DarkComet) RAT.
+
+#### Analysis of a baseline clean image vs an infected one
 If a malware sample is available (such as a malicious executable, a PDF or MS Office file), then VolDiff can be used to highlight the system changes introduced by the sample:
 
 1. Capture a memory dump of a clean Windows system and save it as "baseline.vmem". This image will serve as a baseline for the analysis.
