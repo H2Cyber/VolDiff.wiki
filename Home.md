@@ -37,8 +37,6 @@ Once the VolDiff script is downloaded and the Volatility framework is installed,
 
 `python VolDiff.py --help`
 
-The default Volatility path used in VolDiff is `vol.py`. This path can be easily changed by modifying the `path_to_volatility` variable within VolDiff.py.
-
 How to use VolDiff
 -------------------
 
@@ -79,6 +77,19 @@ How to speed up VolDiff execution time
 VolDiff automates the execution of 40+ Volatility plugins on each supplied memory image. The tool is _expected_ to take some time (usually no less than 10 minutes) to complete.
 
 The `max_concurrent_subprocesses` variable in VolDiff.py defines the maximum number of processes launched by VolDiff at the same time. That variable is set to `3` by default, but it can be easily changed to speed up (or slow down) VolDiff.
+
+How to fix the "No such file or directory" error
+-------------------------------------------------
+
+The default Volatility path used in VolDiff is `vol.py`. If volatility is installed somewhere else then the following error may be observed:
+
+`OSError: [Errno 2] No such file or directory`
+
+The Volatility path used in VolDiff can be easily changed by modifying the `path_to_volatility` variable within VolDiff.py.
+
+Alternatively the path to vol.py can be exported (on non-Windows systems) using the following command:
+
+`export PATH=$PATH:/home/golden/volatility`
 
 Credits
 ---------
