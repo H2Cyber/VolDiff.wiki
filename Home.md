@@ -26,7 +26,7 @@ The installation steps for Volatility 2.4 are documented [here](https://github.c
 
 `sudo apt-get install python-pip`
 
-`sudo pip install distorm3 yara pycrypto openpyxl`
+`sudo pip install distorm3 yara pycrypto openpyxl simplejson`
 
 
 4) Test Volatility using the following command:
