@@ -8,13 +8,13 @@ VolDiff can also be used against a single Windows memory image to automate Volat
 
 How to install VolDiff prerequisites
 -------------------------------------
-VolDiff is written in Python (2.7) and was mainly tested / executed on [Ubuntu](http://www.ubuntu.com/) 14.04. It should work on Linux-based systems where the Volatility 2.4 framework is installed.
+VolDiff is written in Python (2.7) and was mainly tested / executed on [Ubuntu](http://www.ubuntu.com/) 14.04. It should work on Linux-based systems where the Volatility 2.5 framework is installed.
 
-The installation steps for Volatility 2.4 are documented [here](https://github.com/volatilityfoundation/volatility/wiki/Installation). The following instructions can be followed to install Volatility 2.4 on Ubuntu 14.04:
+The installation steps for Volatility 2.5 are documented [here](https://github.com/volatilityfoundation/volatility/wiki/Installation). The following instructions can be followed to install Volatility 2.5 on Ubuntu 14.04:
 
-1) Download the [Volatility 2.4 source code tarball](http://downloads.volatilityfoundation.org/releases/2.4/volatility-2.4.tar.gz).
+1) Download the [Volatility 2.5 ZIP source code](http://downloads.volatilityfoundation.org/releases/2.5/volatility-2.5.zip).
 
-2) Extract the Volatility source code from the tarball archive, and use the included `setup.py` script to install the framework:
+2) Extract the Volatility source code from the ZIP file, and use the included `setup.py` script to install the framework:
 
 `python setup.py build`
 
